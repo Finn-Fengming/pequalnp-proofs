@@ -1,6 +1,6 @@
+import PEqualNP.Defs
 -- ExactFront + SliceLib hybrid proof.
 -- Core ExactFront framework adapted from hostiefofostie (Apache-2.0, open-goat/pequalnp-proofs).
-import PEqualNP.Defs
 namespace PEqualNP.Outside.V_meta_133795__k13
 namespace Core
 namespace CircuitNormalization
